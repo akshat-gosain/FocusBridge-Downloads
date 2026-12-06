@@ -274,8 +274,12 @@ hosts public download/support materials; visiting GitHub is subject to GitHub's
 own data handling. Sending a support email shares the information you include with
 the operator and the email provider. Data may be processed outside your country.
 
-FocusBridge does not sell your data, use Health or device-usage data for advertising,
-share it with data brokers, or configure cross-company advertising tracking.
+FocusBridge does not sell your data, share it with data brokers, use Health data
+for advertising, or configure cross-company advertising tracking. Optional first-party
+referral promotion uses account identifiers, friend connections and a qualifying
+computer-focus milestone as described above. Support reminders use eligible
+computer focus, not Health information or a claim of time saved. No advertising
+network receives your usage history.
 Access to Health, Screen Time, Accessibility and Safari extensions remains under
 your platform's permission controls.
 
