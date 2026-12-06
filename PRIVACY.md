@@ -1,6 +1,6 @@
 # FocusBridge Privacy Notice
 
-Updated November 27, 2026. Applies to the FocusBridge iPhone and Android apps, Mac and Windows
+Updated December 6, 2026. Applies to the FocusBridge iPhone and Android apps, Mac and Windows
 companions, Safari extensions and associated FocusBridge account service.
 
 FocusBridge is operated by Akshat Gosain. For privacy requests or support, contact
@@ -102,6 +102,52 @@ wellness uploads. Previously credited rewards remain. A fixed daily reward goal
 may remain locally until the next daily update to prevent duplicate rewards.
 You can also manage Health permissions in Apple's Health app. Deleting the
 FocusBridge account does not delete your underlying Apple Health records.
+
+## Optional Friends And Referral Rewards (iPhone Build 40 And Later)
+
+Friends needs a connected personal account. The service stores invitation codes,
+friend requests/connections, sharing choices, referral attribution and reward
+receipts. It does not scan/upload your address book, phone numbers or contact
+emails. The system share sheet lets you choose a recipient/channel; the app does
+not message contacts automatically. Invitation codes are not login credentials.
+
+Detailed focus sharing defaults off and requires your separate choice. Accepted
+friends can then see eligible computer-focus totals, productivity-earned minutes
+and the account-day date. They do not receive selected apps/sites, distraction
+usage/balance, raw Health data or Health-derived rewards. Turn sharing off or block
+a friend to stop future access. Previously viewed information cannot be recalled.
+
+Entering an invitation code attributes your invitation to its owner. The owner can
+see whether the qualifying focus milestone is met and receive a referral bonus,
+even with detailed sharing off; this is explained before sending the request.
+Only the inviter is rewarded after qualifying genuine new-user activity. There is
+no reward for ratings/reviews, no cash value and no reward to the new user just
+for installing/signing up. Current eligibility, expiry and claim limits appear in
+Friends. Friend connections and awarded credits remain until removed/account deletion.
+
+Referral attribution is removed after 90 days. An HMAC of a qualifying Apple
+account identifier is retained for 90 days, including after account deletion, to
+prevent repeat claims; it contains no raw Apple identifier or contact details.
+Deletion removes associated friend relationships. A referrer's already-earned
+credit may remain with the deleted friend's identifier removed. Routine encrypted
+backups expire under the existing 14-day policy.
+
+## Optional Developer Support
+
+Current access is free, with no automatic charge or configured paid trial.
+A support link appears only in supported App Store storefronts (currently the
+United States) and opens the developer's Buy Me a Coffee page in the browser.
+Support does not provide digital content, bonus time or different app access.
+Buy Me a Coffee/payment providers process payments under their own policies;
+FocusBridge receives no card details and does not treat returning as proof of payment.
+The public download website may also offer voluntary support.
+
+Reminders use eligible computer focus, not Health data or private Screen Time
+reports, and do not claim measured savings or a dollar valuation. Reminder dates,
+dismissal and optional self-reported support preferences are local per-account
+data, not verified payment receipts. Reminders are at most weekly; after reported
+support they are at most monthly, excluding the reported-support month. You can
+stop reminders. No support-request push notifications are sent.
 
 ## Live Activities And Apple Services
 
