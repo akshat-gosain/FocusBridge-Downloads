@@ -70,3 +70,7 @@ was tested on a phone. This APK is not a Google Play release.
 
 ActivityWatch is an independently developed, open-source application, not a hidden service.
 Its original signature is preserved. See THIRD_PARTY_NOTICES.txt for upstream source and licensing.
+
+## Support independent development
+
+FocusBridge is currently free and independently funded. You can optionally [buy the developer a coffee](https://buymeacoffee.com/akshat_gosain_) to support development and hosting. Support does not purchase features, bonus minutes or a subscription. Installing the app creates no automatic charge or paid trial.
