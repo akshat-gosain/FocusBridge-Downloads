@@ -1,25 +1,19 @@
-# FocusBridge Downloads
+# FocusBridge — earn your breaks
 
-Public installers and release notes only. FocusBridge application source, server credentials,
-pairing links, device logs and developer archives do not belong in this repository.
+**Focus. Move. Earn your breaks.** Focused computer work and optional Apple Health Move progress build a daily balance for selected distractions on your iPhone. When your balance runs low, eligible work or movement gives you a way to build it back.
 
-**Mac, Windows and Android downloads are available. [Join FocusBridge on TestFlight](https://testflight.apple.com/join/JNZdkMqz).**
-The public TestFlight link is open. App Store review and public App Store release
-are separate; a TestFlight invitation is not an App Store listing.
-Update to **0.3.0 (33)** for optional sign-in, Screen Time setup without registration,
-and guided Mac/Windows downloads and pairing. Choose **Continue without sign-in**
-to use the daily phone balance; connect an Apple account in Settings when you
-want recovery or computer pairing. The earlier
-app-selection setup fix is included: choose your apps/categories/websites and tap
-**Done** to save.
-Do not use historical development-signed disk images as a public release.
+**[Download FocusBridge on the App Store](https://apps.apple.com/app/id6837241978)** · [Try the latest TestFlight version](https://testflight.apple.com/join/JNZdkMqz)
 
-The App Store listing is **FocusBridge: Earn Your Time**. The first release is free,
-with no purchase, subscription or account-access expiry. Each TestFlight build
-still has Apple's build expiry.
+Start with 35 daily minutes. Four eligible focused minutes on your computer earn one break minute. Optional Move milestones can add up to 40 minutes per account day. Only confirmed active use spends the balance; each access window lasts up to seven elapsed minutes. These are product rules, not measured average outcomes.
+
+Start on your iPhone: choose **Continue without sign-in**, authorize Screen Time if you want protection, select your apps or websites, and tap **Done**. Sign in with Apple when you want account recovery and guided computer pairing. The app links you to the Mac or Windows installer and creates a private, one-use connection link. No Xcode or developer account is needed to install the App Store app.
+
+The iPhone app is free, with no purchase, subscription or account-access expiry. TestFlight builds have Apple's individual build expiry. Mac, Windows and Android downloads are listed below; their platform-specific signing and test limits are documented.
 
 See the [setup/support guide](SUPPORT.md) and [privacy notice](PRIVACY.md).
 Support/privacy contact: [akshat.gosain1990@gmail.com](mailto:akshat.gosain1990@gmail.com).
+
+Public installers and release notes only. Application source, server credentials, pairing links, device logs and developer archives do not belong in this repository. Do not use historical development-signed disk images as a public release.
 
 ## Mac Installation
 
@@ -28,10 +22,9 @@ Download the signed, Apple-notarized package from the [Mac companion release](ht
 - `macOS-arm64.pkg`: Apple silicon (M-series Macs).
 - `macOS-x86_64.pkg`: Intel Macs.
 
-Install the iPhone app from TestFlight, then choose
-**Continue with Apple**. Follow **Connect your computer → Mac** in the iPhone setup to install
+Install the iPhone app from the [App Store](https://apps.apple.com/app/id6837241978) or TestFlight, then sign in with Apple for computer pairing. Follow **Connect your computer → Mac** in the iPhone setup to install
 the companion and connect both devices to that account. Mac installation alone
-does not create an account. App Store review and release are separate.
+does not create an account.
 
 Open the package and complete the standard macOS installer. It installs FocusBridge and the
 official ActivityWatch collector into Applications. No Terminal commands or Xcode are needed.
@@ -53,9 +46,8 @@ it. Its release page includes the signing status, SHA-256 and native check resul
 Do not disable Windows security protections. A real-PC foreground/idle/browser
 acceptance check is still outstanding.
 
-iPhone build **33** is available through the public TestFlight link and includes
-installer links and Windows pairing. Historical build 30 supports Mac setup only.
-In the updated iPhone app choose **Settings →
+The current iPhone app on the App Store and TestFlight includes installer links and Windows pairing.
+Choose **Settings →
 Connect your computer → Windows**, send the installer link to your PC, then create
 a private connection link/code. Open FocusBridge on Windows and confirm Connect.
 
