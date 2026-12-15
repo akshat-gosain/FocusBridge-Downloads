@@ -17,7 +17,7 @@ Public installers and release notes only. Application source, server credentials
 
 ## Mac Installation
 
-Download the signed, Apple-notarized package from the [Mac companion release](https://github.com/akshat-gosain/FocusBridge-Downloads/releases/tag/v0.3.0-beta):
+Download the signed, Apple-notarized package from the [Mac companion release](https://github.com/akshat-gosain/FocusBridge-Downloads/releases/tag/macos-v0.3.2):
 
 - `macOS-arm64.pkg`: Apple silicon (M-series Macs).
 - `macOS-x86_64.pkg`: Intel Macs.
@@ -32,11 +32,13 @@ Open FocusBridge, then use Connect your computer → Mac on the iPhone to send i
 Confirm the connection on the Mac. Grant ActivityWatch Accessibility permission when requested,
 choose productive apps, and optionally enable launch at login. Permissions remain your choice.
 
+Add Safari as a productive app to earn from active web work when ActivityWatch can identify the page. YouTube, Instagram, and sites marked distracting are excluded.
+
 macOS 14 or later is required. The iPhone app requires iOS 17.4 or later.
 
 ## Windows Installation
 
-Download [FocusBridge for Windows x64](https://github.com/akshat-gosain/FocusBridge-Downloads/releases/tag/windows-v0.3.0).
+Download [FocusBridge for Windows x64](https://github.com/akshat-gosain/FocusBridge-Downloads/releases/tag/windows-v0.3.1).
 The setup EXE includes the .NET runtime and official ActivityWatch collector; no
 SDK, Terminal commands or separate collector installation is needed. Windows 10
 version 2004 or later, or Windows 11, is required.
@@ -54,7 +56,7 @@ a private connection link/code. Open FocusBridge on Windows and confirm Connect.
 A Mac and a Windows PC can both contribute to one account. Productive seconds from
 different computers are combined, with simultaneous intervals counted once, not
 twice. Each computer needs its own one-use connection link. Adding Windows does
-not disconnect a Mac or reset the phone balance. See [Windows setup](WINDOWS_SETUP.md).
+not disconnect a Mac or reset the phone balance. Use the ActivityWatch browser extension and enable **Count active browsing except excluded sites** for browser earning. See [Windows setup](WINDOWS_SETUP.md).
 
 ## Android Installation
 

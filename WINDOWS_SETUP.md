@@ -20,10 +20,13 @@ Windows PC is still outstanding.
    password or Apple login is needed. Do not share it in a public issue or log.
 3. Use a work app briefly, choose **Refresh recent apps**, then add the apps that
    should qualify as productive. Newly added rules apply from that moment onward.
-4. Optional website earning: install the official ActivityWatch browser extension
-   using the link in FocusBridge. Choose its local bucket and matching browser,
-   save that source, and add productive website hostnames. Generic browser app time
-   does not qualify; private browsing and unknown/ambiguous observations do not earn.
+4. For website earning, install the official ActivityWatch browser extension
+   using the link in FocusBridge. Choose its local bucket and matching browser.
+   Enable **Count active browsing except excluded sites**, then choose **Save browser source**.
+   YouTube, Instagram, and domains marked distracting are excluded. Leave the
+   option off to use only your productive website list. Existing browser settings
+   keep that list-only mode until you enable the new option. Private tabs and
+   intervals without a verified active page do not earn.
 
 FocusBridge stays in the tray when you close its window. Enable **Start FocusBridge
 when I sign in** if wanted. ActivityWatch has its own tray icon and local controls.

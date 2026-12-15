@@ -9,7 +9,7 @@ Health records. Redact private details from screenshots.
 
 ## Release Status
 
-The signed, Apple-notarized [Mac installers](https://github.com/akshat-gosain/FocusBridge-Downloads/releases/tag/v0.3.0-beta)
+The signed, Apple-notarized [Mac installers](https://github.com/akshat-gosain/FocusBridge-Downloads/releases/tag/macos-v0.3.2)
 are available for Apple silicon and Intel. The public [TestFlight link](https://testflight.apple.com/join/JNZdkMqz)
 is open to testers. App Store availability will follow its separate review and
 release process. Mainland China is excluded from App Store availability
@@ -26,7 +26,8 @@ are preserved by the update; uninstalling is not required.
    or from its App Store listing when released.
 2. Sign up using Apple's native sign-in. Account access is free and requires no purchase.
 3. Open the Mac installer link from the app on your own compatible Mac. Choose
-   the package for Apple Silicon or Intel. Windows is not supported.
+   the package for Apple silicon or Intel. Windows PCs can use the
+   [Windows companion](https://github.com/akshat-gosain/FocusBridge-Downloads/releases/tag/windows-v0.3.1).
 4. Install the signed/notarized package containing FocusBridge and the official
    ActivityWatch app. Grant the permissions you choose through macOS itself.
 5. Send the private one-use connection link from your iPhone to the Mac using
@@ -47,8 +48,10 @@ or leaving an unmetered window open. Retry protected access or contact support i
 this repeats. iOS determines callback and Live Activity delivery; a display update
 is not itself proof of measured usage.
 
-Browser productivity requires the configured frontmost-tab tracking integration;
-selecting Safari as a productive application alone does not enable website earning.
+Add Safari as a productive app on your Mac. Active Safari work earns when
+ActivityWatch can identify the current page. YouTube, Instagram, and sites marked
+distracting are excluded. On Windows, configure the ActivityWatch browser
+extension and enable **Count active browsing except excluded sites**.
 The Safari Shorts filter is separate from whole-site Screen Time protection and
 requires enabling the extension and granting the site permission.
 
