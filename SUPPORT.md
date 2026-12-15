@@ -9,7 +9,7 @@ Health records. Redact private details from screenshots.
 
 ## Release Status
 
-The signed, Apple-notarized [Mac installers](https://github.com/akshat-gosain/FocusBridge-Downloads/releases/tag/macos-v0.3.2)
+The signed, Apple-notarized [Mac installers](https://github.com/akshat-gosain/FocusBridge-Downloads/releases/tag/macos-v0.3.3)
 are available for Apple silicon and Intel. The public [TestFlight link](https://testflight.apple.com/join/JNZdkMqz)
 is open to testers. App Store availability will follow its separate review and
 release process. Mainland China is excluded from App Store availability
@@ -27,7 +27,7 @@ are preserved by the update; uninstalling is not required.
 2. Sign up using Apple's native sign-in. Account access is free and requires no purchase.
 3. Open the Mac installer link from the app on your own compatible Mac. Choose
    the package for Apple silicon or Intel. Windows PCs can use the
-   [Windows companion](https://github.com/akshat-gosain/FocusBridge-Downloads/releases/tag/windows-v0.3.1).
+   [Windows companion](https://github.com/akshat-gosain/FocusBridge-Downloads/releases/tag/windows-v0.3.2).
 4. Install the signed/notarized package containing FocusBridge and the official
    ActivityWatch app. Grant the permissions you choose through macOS itself.
 5. Send the private one-use connection link from your iPhone to the Mac using
