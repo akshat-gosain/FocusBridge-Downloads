@@ -17,7 +17,7 @@ Public installers and release notes only. Application source, server credentials
 
 ## Mac Installation
 
-Download the signed, Apple-notarized package from the [Mac companion release](https://github.com/akshat-gosain/FocusBridge-Downloads/releases/tag/macos-v0.3.3):
+Download the signed, Apple-notarized package from the [Mac companion release](https://github.com/akshat-gosain/FocusBridge-Downloads/releases/tag/macos-v0.3.4):
 
 - `macOS-arm64.pkg`: Apple silicon (M-series Macs).
 - `macOS-x86_64.pkg`: Intel Macs.

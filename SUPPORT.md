@@ -9,7 +9,7 @@ Health records. Redact private details from screenshots.
 
 ## Release Status
 
-The signed, Apple-notarized [Mac installers](https://github.com/akshat-gosain/FocusBridge-Downloads/releases/tag/macos-v0.3.3)
+The signed, Apple-notarized [Mac installers](https://github.com/akshat-gosain/FocusBridge-Downloads/releases/tag/macos-v0.3.4)
 are available for Apple silicon and Intel. The public [TestFlight link](https://testflight.apple.com/join/JNZdkMqz)
 is open to testers. App Store availability will follow its separate review and
 release process. Mainland China is excluded from App Store availability
